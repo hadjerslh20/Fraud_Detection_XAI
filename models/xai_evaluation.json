@@ -1,0 +1,102 @@
+{
+  "shap_additivity": {
+    "max_abs_error": 2.980232238769531e-07,
+    "base_value_logodds": -0.00010834615386556834
+  },
+  "shap_seed_stability": {
+    "spearman_mean": 1.0,
+    "topk_overlap_mean": 1.0,
+    "k": 10,
+    "n_models": 5,
+    "importance_std_per_feature": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.9802322387695312e-08,
+      7.275957614183426e-12,
+      0.0,
+      0.0,
+      1.8189894035458565e-12,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "shap_perturbation_stability": {
+    "spearman_mean": 0.9999477124183006,
+    "topk_overlap_mean": 1.0,
+    "mean_abs_prob_change": 0.0,
+    "noise_level": 0.02,
+    "n": 200
+  },
+  "shap_ablation_faithfulness": {
+    "k=1": {
+      "top": 0.10969968140125275,
+      "least": 0.0,
+      "random": 0.0023791289422661066
+    },
+    "k=3": {
+      "top": 0.12490961700677872,
+      "least": 0.0,
+      "random": 0.010706539265811443
+    }
+  },
+  "lime_seed_stability": {
+    "spearman_mean": 0.15147160773933324,
+    "topk_overlap_mean": 0.48888888888888893,
+    "mean_weight_variance": 3.3017640862036296e-05,
+    "seeds": [
+      42,
+      100,
+      202
+    ],
+    "k": 5,
+    "n": 15
+  },
+  "lime_fidelity_and_deletion": {
+    "local_r2_mean": 0.25306983838328034,
+    "local_r2_min": 0.06256488981048158,
+    "n": 15,
+    "k=1": {
+      "top": 0.1427507996559143,
+      "least": 0.0,
+      "random": 0.0
+    },
+    "k=3": {
+      "top": 0.1427507996559143,
+      "least": 0.0,
+      "random": 0.02379128895699978
+    }
+  }
+}

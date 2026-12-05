@@ -1,0 +1,335 @@
+{
+  "use_risk_score": true,
+  "threshold": 0.4084644317626953,
+  "best_params": {
+    "subsample": 1.0,
+    "scale_pos_weight": 2.1058656491259207,
+    "reg_lambda": 1,
+    "reg_alpha": 0.1,
+    "n_estimators": 300,
+    "min_child_weight": 1,
+    "max_depth": 5,
+    "learning_rate": 0.01,
+    "gamma": 0,
+    "colsample_bytree": 1.0
+  },
+  "final_n_estimators": 44,
+  "cv_average_precision": 0.9999955222714949,
+  "feature_names": [
+    "Transaction_Amount",
+    "Account_Balance",
+    "Daily_Transaction_Count",
+    "Avg_Transaction_Amount_7d",
+    "Failed_Transaction_Count_7d",
+    "Card_Age",
+    "Transaction_Distance",
+    "Risk_Score",
+    "Transaction_Hour",
+    "Transaction_Day",
+    "Transaction_Month",
+    "Transaction_Weekday",
+    "Is_Night",
+    "Is_Business_Hours",
+    "IP_Address_Flag",
+    "Previous_Fraudulent_Activity",
+    "Is_Weekend",
+    "Transaction_Type_ATM Withdrawal",
+    "Transaction_Type_Bank Transfer",
+    "Transaction_Type_Online",
+    "Transaction_Type_POS",
+    "Device_Type_Laptop",
+    "Device_Type_Mobile",
+    "Device_Type_Tablet",
+    "Location_London",
+    "Location_Mumbai",
+    "Location_New York",
+    "Location_Sydney",
+    "Location_Tokyo",
+    "Merchant_Category_Clothing",
+    "Merchant_Category_Electronics",
+    "Merchant_Category_Groceries",
+    "Merchant_Category_Restaurants",
+    "Merchant_Category_Travel",
+    "Card_Type_Amex",
+    "Card_Type_Discover",
+    "Card_Type_Mastercard",
+    "Card_Type_Visa",
+    "Authentication_Method_Biometric",
+    "Authentication_Method_OTP",
+    "Authentication_Method_PIN",
+    "Authentication_Method_Password"
+  ],
+  "audit": {
+    "n_rows": 50000,
+    "n_missing_total": 0,
+    "missing_by_col": {},
+    "n_duplicates": 0,
+    "fraud_ratio": 0.32134
+  },
+  "split_sizes": [
+    35000,
+    7500,
+    7500
+  ],
+  "fraud_ratios": [
+    0.3219714285714286,
+    0.3144,
+    0.3253333333333333
+  ],
+  "time_range": {
+    "train_end": "2023-09-12 22:31:00",
+    "test_start": "2023-11-07 10:10:00"
+  },
+  "user_input_cols": {
+    "num": [
+      "Transaction_Amount",
+      "Account_Balance",
+      "Avg_Transaction_Amount_7d",
+      "Card_Age",
+      "Transaction_Distance",
+      "Risk_Score",
+      "Daily_Transaction_Count",
+      "Failed_Transaction_Count_7d"
+    ],
+    "bin": [
+      "IP_Address_Flag",
+      "Previous_Fraudulent_Activity"
+    ],
+    "cat": [
+      "Transaction_Type",
+      "Device_Type",
+      "Location",
+      "Merchant_Category",
+      "Card_Type",
+      "Authentication_Method"
+    ]
+  },
+  "cat_options": {
+    "Transaction_Type": [
+      "ATM Withdrawal",
+      "Bank Transfer",
+      "Online",
+      "POS"
+    ],
+    "Device_Type": [
+      "Laptop",
+      "Mobile",
+      "Tablet"
+    ],
+    "Location": [
+      "London",
+      "Mumbai",
+      "New York",
+      "Sydney",
+      "Tokyo"
+    ],
+    "Merchant_Category": [
+      "Clothing",
+      "Electronics",
+      "Groceries",
+      "Restaurants",
+      "Travel"
+    ],
+    "Card_Type": [
+      "Amex",
+      "Discover",
+      "Mastercard",
+      "Visa"
+    ],
+    "Authentication_Method": [
+      "Biometric",
+      "OTP",
+      "PIN",
+      "Password"
+    ]
+  },
+  "num_stats": {
+    "Transaction_Amount": {
+      "min": 0.0,
+      "median": 70.035,
+      "max": 1174.14
+    },
+    "Account_Balance": {
+      "min": 500.48,
+      "median": 50512.53,
+      "max": 99998.31
+    },
+    "Avg_Transaction_Amount_7d": {
+      "min": 10.01,
+      "median": 256.55,
+      "max": 500.0
+    },
+    "Card_Age": {
+      "min": 1.0,
+      "median": 120.0,
+      "max": 239.0
+    },
+    "Transaction_Distance": {
+      "min": 0.25,
+      "median": 2495.21,
+      "max": 4999.93
+    },
+    "Risk_Score": {
+      "min": 0.0001,
+      "median": 0.5022,
+      "max": 1.0
+    },
+    "Daily_Transaction_Count": {
+      "min": 1.0,
+      "median": 7.0,
+      "max": 14.0
+    },
+    "Failed_Transaction_Count_7d": {
+      "min": 0.0,
+      "median": 2.0,
+      "max": 4.0
+    }
+  },
+  "metrics": {
+    "test": {
+      "threshold": 0.4084644317626953,
+      "accuracy": 0.9996,
+      "precision": 0.9987720016373312,
+      "recall": 1.0,
+      "f1": 0.9993856235920541,
+      "roc_auc": 0.999998056113523,
+      "pr_auc": 0.9999959641331533,
+      "confusion_matrix": {
+        "tn": 5057,
+        "fp": 3,
+        "fn": 0,
+        "tp": 2440
+      },
+      "roc": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0003952569169960474,
+          0.0003952569169960474,
+          0.0003952569169960474,
+          0.0003952569169960474,
+          0.0003952569169960474,
+          0.0005928853754940712,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.6286885245901639,
+          0.9926229508196721,
+          0.9942622950819672,
+          0.9950819672131147,
+          0.9950819672131147,
+          0.9967213114754099,
+          0.9979508196721312,
+          0.9995901639344262,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "pr": {
+        "precision": [
+          0.3253333333333333,
+          0.9987720016373312,
+          0.9991809991809992,
+          0.9991806636624334,
+          0.999179991799918,
+          0.9991793188346327,
+          0.9991789819376026,
+          0.9991786447638604,
+          0.9991783073130649,
+          0.9991769547325103,
+          0.9995883079456567,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "recall": [
+          1.0,
+          1.0,
+          1.0,
+          0.9995901639344262,
+          0.9987704918032787,
+          0.9979508196721312,
+          0.9975409836065574,
+          0.9971311475409836,
+          0.9967213114754099,
+          0.9950819672131147,
+          0.9950819672131147,
+          0.9950819672131147,
+          0.9946721311475409,
+          0.9942622950819672,
+          0.9926229508196721,
+          0.6286885245901639,
+          0.0
+        ]
+      }
+    },
+    "test_at_0.5": {
+      "threshold": 0.5,
+      "accuracy": 0.9989333333333333,
+      "precision": 0.9991789819376026,
+      "recall": 0.9975409836065574,
+      "f1": 0.9983593109105825,
+      "roc_auc": 0.999998056113523,
+      "pr_auc": 0.9999959641331533,
+      "confusion_matrix": {
+        "tn": 5058,
+        "fp": 2,
+        "fn": 6,
+        "tp": 2434
+      }
+    },
+    "train": {
+      "threshold": 0.4084644317626953,
+      "accuracy": 0.9991058823529412,
+      "precision": 0.9972191730698866,
+      "recall": 1.0,
+      "f1": 0.9986076505935806,
+      "roc_auc": 0.9999980696519934,
+      "pr_auc": 0.9999952123660649,
+      "confusion_matrix": {
+        "tn": 28835,
+        "fp": 38,
+        "fn": 0,
+        "tp": 13627
+      }
+    },
+    "validation_from_train_only_model": {
+      "threshold": 0.4084644317626953,
+      "accuracy": 0.9986666666666667,
+      "precision": 0.995777027027027,
+      "recall": 1.0,
+      "f1": 0.9978840457046128,
+      "roc_auc": 0.9999985979191801,
+      "pr_auc": 0.9999967725638048,
+      "confusion_matrix": {
+        "tn": 5132,
+        "fp": 10,
+        "fn": 0,
+        "tp": 2358
+      }
+    },
+    "baseline_validation": {
+      "threshold": 0.5,
+      "accuracy": 0.9996,
+      "precision": 1.0,
+      "recall": 0.9987277353689568,
+      "f1": 0.9993634627625716,
+      "roc_auc": 0.9999980205917837,
+      "pr_auc": 0.9999957038287333,
+      "confusion_matrix": {
+        "tn": 5142,
+        "fp": 0,
+        "fn": 3,
+        "tp": 2355
+      }
+    }
+  }
+}
